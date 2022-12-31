@@ -6,6 +6,7 @@ The JSON file contains a list of application configurations with the key `entrie
 An application configuration contains following data.
 | Key            | Description
 |----------------|------------------
+|`enabled`| If false, this application configuration will be ignored completely
 |`name`| The name of the application
 |`command`| The command to execute (i.e. the path to the executable)
 |`arguments`| An array of strings representing the command-line arguments
@@ -18,6 +19,7 @@ An application configuration contains following data.
 {
   "entries": [
     {
+      "enabled": true,
       "name": "Neosoid",
 
       "command": "C:\\Stuff\\Neosoid.exe",
