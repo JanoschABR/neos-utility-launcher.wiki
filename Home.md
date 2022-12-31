@@ -15,6 +15,9 @@ An application configuration contains following data.
 |`maxRestarts`| The maximum amount of times `autoRestart` is allowed to restart the application
 
 ## Example
+> ### Hint
+> The JSON format does not normally allow the use of backwards slash characters.  
+> To use them anyways, escape them: `\\`
 ```json
 {
   "entries": [
